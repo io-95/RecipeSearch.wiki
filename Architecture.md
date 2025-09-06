@@ -1,1 +1,1 @@
-Comming soon!
+- [Architecture ‐ Introduction and Goals](https://github.com/io-95/RecipeSearch/wiki/Architecture---Introduction-and-Goals)
