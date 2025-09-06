@@ -1,1 +1,1 @@
-- [Architecture ‐ Introduction and Goals](https://github.com/io-95/RecipeSearch/wiki/Architecture---Introduction-and-Goals)
+1. [Architecture ‐ Introduction and Goals](https://github.com/io-95/RecipeSearch/wiki/Architecture-%E2%80%90-Introduction-and-Goals)
