@@ -1,1 +1,2 @@
 1. [Architecture ‐ Introduction and Goals](https://github.com/io-95/RecipeSearch/wiki/Architecture-%E2%80%90-Introduction-and-Goals)
+2. [Architecture ‐ Context Boundary](https://github.com/io-95/RecipeSearch/wiki/Architecture-%E2%80%90-Context-Boundary)
