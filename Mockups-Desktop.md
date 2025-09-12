@@ -1,6 +1,5 @@
 # Mockups
 
-## Desktop
 ### Landing Page
 <img width="1488" height="988" alt="Recipe Discovery Home Page" src="https://github.com/user-attachments/assets/a127d198-99db-439d-8c9f-95e0d3924c18" />
 ### Indgridient Search Page
