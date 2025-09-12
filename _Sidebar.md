@@ -15,4 +15,5 @@
  1. [Introduction](https://github.com/io-95/RecipeSearch/wiki/Introduction)
  2. [Mochups Desktop](https://github.com/io-95/RecipeSearch/wiki/Mockups-Desktop)
  3. [Mochups Mobile](https://github.com/io-95/RecipeSearch/wiki/Mockups-Mobile)
+ 4. [Styleguide](https://github.com/io-95/RecipeSearch/wiki/Styleguide)
 </details>
