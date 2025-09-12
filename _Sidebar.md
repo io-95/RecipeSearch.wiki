@@ -8,3 +8,8 @@
  3. [Architecture - Solution Strategy](https://github.com/io-95/RecipeSearch/wiki/Architecture-%E2%80%90-Solution-Strategy)
  4. [Architecture ‐ Building Block View](https://github.com/io-95/RecipeSearch/wiki/Architecture-%E2%80%90-Building-Block-View)
 </details>
+
+<details open>
+ <summary>User Interface</summary>
+
+</details>
