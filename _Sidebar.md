@@ -13,4 +13,5 @@
  <summary>User Interface</summary>
 
  1. [Introduction](https://github.com/io-95/RecipeSearch/wiki/Introduction)
+ 2. [Mochups Desktop](https://github.com/io-95/RecipeSearch/wiki/Mockups-Desktop)
 </details>
