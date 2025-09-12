@@ -4,8 +4,8 @@ This directory contains the main user interface design artifacts of the
 RecipeSearch project.
 
 ## Content
-- `mockups/`: High-fidelity UI mockups exported from visily.ai (PNG)
-- `styleguide/`: Basic UI style guides (colors, typography, components)
+- `mockups`: High-fidelity UI mockups exported from visily.ai (PNG)
+- `styleguide`: Basic UI style guides (colors, typography, components)
 
 ## Visily Project
 The complete and always up-to-date UI design is maintained in Visily:  
