@@ -19,4 +19,4 @@
  4. [Styleguide](https://github.com/io-95/RecipeSearch/wiki/Styleguide)
 </details>
 
-[Developement Guidlines](https://github.com/io-95/RecipeSearch/wiki/Developement-Guidlines)
+[Development Guidlines](https://github.com/io-95/RecipeSearch/wiki/Development-Guidlines)
