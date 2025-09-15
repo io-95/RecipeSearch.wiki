@@ -18,3 +18,5 @@
  3. [Mochups Mobile](https://github.com/io-95/RecipeSearch/wiki/Mockups-Mobile)
  4. [Styleguide](https://github.com/io-95/RecipeSearch/wiki/Styleguide)
 </details>
+
+[Developement Guidlines](https://github.com/io-95/RecipeSearch/wiki/Developement-Guidlines)
