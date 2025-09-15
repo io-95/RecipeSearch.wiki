@@ -7,6 +7,7 @@
  2. [Context Boundary](https://github.com/io-95/RecipeSearch/wiki/Context-Boundary)
  3. [Solution Strategy](https://github.com/io-95/RecipeSearch/wiki/Solution-Strategy)
  4. [Building Block View](https://github.com/io-95/RecipeSearch/wiki/Building-Block-View)
+ 5. [Runtime View](https://github.com/io-95/RecipeSearch/wiki/Runtime-View)
 </details>
 
 <details open>
