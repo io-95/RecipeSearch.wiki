@@ -24,10 +24,10 @@ Each relationship reflects a logical connection based on usage or data flow, rat
 
 The goal is to provide a clear understanding of how the major components of RecipeSearch cooperate to fulfill the system's functionality.
 
-- `Recipe`: is a single Recipe entry and is part of `Models`. It contains the attributes `Picture`, `IngridienList`, `Description` and `Youtube_Link`
-- **Interactionflow of the Frontend** (if the recipe is already in the memmory): `User` → `View` → `Client State` → `View`
-- **Interactionflow of the Frontend** (if the recipe is not in the memmory): `User` → `View` → `Client State` → `Service` → `Backend REST API`
-- **Interactionflow of the Backend**: `Frontend REST API` → `Router` → `Controller` → `Service` → `Models` → `External Database`
+- `Recipe`: is a single Recipe entry and is part of `Models`. It contains the attributes `Picture`, `IngridienList`, `Description` and `Youtube_Link`.
+- Frotend to Backend: The frontend is communicating over the `Service` module via REST API with the Backend.
+- Backend to Frontend: The Backend is communicating over the `Router` module via the same REST API with the frontend and is sending for example a sinlge Recipe in JSON format to the frontend.
+- Backend to Database: The backend is communicating over the module `Service` with the Database over an open-source REST API.
 
 ## 4.3 Building Block Diagram
 <img width="773" height="1269" alt="Buildingblock_view" src="https://github.com/user-attachments/assets/04b0b83e-a38e-4f07-81a0-5c392aca3fff" />
