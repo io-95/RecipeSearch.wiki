@@ -35,8 +35,8 @@ The following branching strategy applies:
   - Branches should be based on `dev`.
 
 ### Example branch names:
-- `feature/add_reporting`
-- `bugfix/fix_date_filter`
+- `feature/add_landingpage`
+- `bugfix/fix_button_color_change_on_click`
 
 ## 4. Commit Guidelines
 
