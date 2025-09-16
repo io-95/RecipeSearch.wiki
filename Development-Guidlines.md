@@ -3,6 +3,7 @@
 These guidelines define the conventions and workflow for developing and maintaining the RecipeSearch project. They aim to ensure consistent code quality, traceable changes, and clear documentation throughout the project lifecycle.
 
 ## 1. Coding Conventions
+comming soon.
 
 ## 2. Documentation Standards
 
@@ -46,4 +47,4 @@ To ensure clear project history:
 - Group related changes in a single commit (do not mix unrelated edits).
 
 ## 5. Tooling and Environment
-
+comming soon.
