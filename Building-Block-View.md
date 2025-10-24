@@ -16,7 +16,7 @@ The backend follows a layered architecture inspired by MVC:
 - **Models:** Define data structures and act as abstraction over the external recipe data.
 
 
-## 4.1 Relatinships
+## 4.2 Relatinships
 The following section describes how the internal building blocks of the system interact with each other.
 It focuses on the responsibilities and communication between components such as input handling, transaction creation, and data persistence.
 
